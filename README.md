@@ -6,6 +6,9 @@ _Modern protocol-side framework implemented based on NTQQ._
 
 </div>
 
+
+A continuation of NapCatQQ (NTQQ OneBot 11) after upstream ended maintenance in 2026-11: resumed from the last complete source snapshot and fixed 30+ upstream bugs and memory leaks.
+
 ---
 
 > [!IMPORTANT]
